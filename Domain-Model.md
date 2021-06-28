@@ -1,4 +1,4 @@
-﻿
+[제작 과정 블로그 포스팅](https://blog.naver.com/dydwlsdydgn/222413638495)
 ### 용어
 
 - 도메인 : 사용자가 프로그램을 사용하는 대상 분야
@@ -24,4 +24,5 @@
 
 _따라서 디자인 모델을 통해 만든 시스템 이미지가 사용자 모델을 정확하게 반영하도록 노력하는 것이 키포인트이다._
 
+![도메인모델](https://drive.google.com/file/d/1FN4T_StqIQut_PH9p1pPQ-C72lXRcFWU/view?usp=sharing)
 ﻿
