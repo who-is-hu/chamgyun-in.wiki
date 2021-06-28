@@ -24,6 +24,6 @@
 
 _따라서 디자인 모델을 통해 만든 시스템 이미지가 사용자 모델을 정확하게 반영하도록 노력하는 것이 키포인트이다._
 
-![도메인모델](https://drive.google.com/file/d/1FN4T_StqIQut_PH9p1pPQ-C72lXRcFWU)
+![도메인모델](https://drive.google.com/file/1FN4T_StqIQut_PH9p1pPQ-C72lXRcFWU)
 
 ﻿
