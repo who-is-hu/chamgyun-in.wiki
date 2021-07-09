@@ -1,26 +1,26 @@
-Main View - 인기
-![](Simulator Screen Shot - iPhone 11 Pro Max - 2021-07-09 at 17.51.24.png)
+## Main View - 인기  
+![](https://user-images.githubusercontent.com/49086747/125053854-872b7380-e0e0-11eb-8e03-ffe7d91908d8.png)
 
-Main View - 인기 -> 검색 - 1
-![](Simulator Screen Shot - iPhone 11 Pro Max - 2021-07-09 at 17.51.29.png)
+## Main View - 인기 -> 검색 - 1
+![](https://user-images.githubusercontent.com/49086747/125053872-8b579100-e0e0-11eb-9aba-c09f07ab66ab.png)
 
-Main View - 인기 -> 검색 - 2
-![](Simulator Screen Shot - iPhone 11 Pro Max - 2021-07-09 at 17.51.34.png)
+## Main View - 인기 -> 검색 - 2
+![](https://user-images.githubusercontent.com/49086747/125053886-8eeb1800-e0e0-11eb-9044-8d416578d0b8.png)
 
-Main View - 인기 -> 고민생성(추가)
-![](Simulator Screen Shot - iPhone 11 Pro Max - 2021-07-09 at 17.51.39.png)
+## Main View - 인기 -> 고민생성(추가)
+![](https://user-images.githubusercontent.com/49086747/125053901-927e9f00-e0e0-11eb-875c-35e1fe4e1037.png)
 
-Main View - 인기 -> 고민생성(추가) - OX
-![](Simulator Screen Shot - iPhone 11 Pro Max - 2021-07-09 at 17.51.46.png)
+## Main View - 인기 -> 고민생성(추가) - OX
+![](https://user-images.githubusercontent.com/49086747/125053913-95798f80-e0e0-11eb-8286-4fd997a6137b.png)
 
-Main View - 인기 -> 고민생성(추가) - N
-![](Simulator Screen Shot - iPhone 11 Pro Max - 2021-07-09 at 17.51.54.png)
+## Main View - 인기 -> 고민생성(추가) - N
+![](https://user-images.githubusercontent.com/49086747/125053924-97dbe980-e0e0-11eb-837b-0e90ec781f3f.png)
 
-Main View - 해시태그
-![](Simulator Screen Shot - iPhone 11 Pro Max - 2021-07-09 at 17.52.00.png)
+## Main View - 해시태그
+![](https://user-images.githubusercontent.com/49086747/125053932-9a3e4380-e0e0-11eb-93c2-6950a189c5ab.png)
 
-Main View - 해시태그 -> 태그선택
-![](Simulator Screen Shot - iPhone 11 Pro Max - 2021-07-09 at 17.52.06.png)
+## Main View - 해시태그 -> 태그선택
+![](https://user-images.githubusercontent.com/49086747/125053940-9ca09d80-e0e0-11eb-81ef-54f867d66d4a.png)
 
-Main View - 더보기
-![](Simulator Screen Shot - iPhone 11 Pro Max - 2021-07-09 at 17.52.12.png)
+## Main View - 더보기
+![](https://user-images.githubusercontent.com/49086747/125053947-9e6a6100-e0e0-11eb-8368-f668cd8f94d3.png)
