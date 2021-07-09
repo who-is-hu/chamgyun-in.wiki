@@ -24,3 +24,6 @@
 
 ## Main View - 더보기
 ![](https://user-images.githubusercontent.com/49086747/125053947-9e6a6100-e0e0-11eb-8368-f668cd8f94d3.png)
+
+## Main View - 더보기 -> 관심사 수정
+![](https://user-images.githubusercontent.com/49086747/125060814-b2fe2780-e0e7-11eb-9249-325e003b25c8.png)
