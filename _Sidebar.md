@@ -3,6 +3,7 @@
 - ERD
 - [Domain Model](https://github.com/who-is-hu/chamgyun-in/wiki/Domain-Model)
 - [Usecase](https://github.com/who-is-hu/chamgyun-in/wiki/%EC%9C%A0%EC%A6%88%EC%BC%80%EC%9D%B4%EC%8A%A4)
+- [iOS/Prototype](https://github.com/who-is-hu/chamgyun-in/wiki/iOS-:-Prototype)
 ----
 ### Rule
 - [Convention](https://github.com/who-is-hu/chamgyun-in/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
