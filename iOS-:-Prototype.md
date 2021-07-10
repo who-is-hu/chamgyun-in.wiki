@@ -27,3 +27,12 @@
 
 ## Main View - 더보기 -> 관심사 수정
 ![](https://user-images.githubusercontent.com/49086747/125060814-b2fe2780-e0e7-11eb-9249-325e003b25c8.png)
+
+## Main View - 더보기 -> 내고민, 답한 고민
+![](https://user-images.githubusercontent.com/49086747/125156974-3fb9eb80-e1a3-11eb-81a9-6fac2ab39b75.png)
+
+## Main View - 더보기 -> 내고민 자세히
+![](https://user-images.githubusercontent.com/49086747/125156979-45afcc80-e1a3-11eb-8307-39ecda422f6c.png)
+
+## Main View - 더보기 -> 답한 고민 자세히
+![](https://user-images.githubusercontent.com/49086747/125156981-49435380-e1a3-11eb-9437-d030994b1549.png)
