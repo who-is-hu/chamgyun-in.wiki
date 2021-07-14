@@ -3,6 +3,7 @@
 [제작 과정 블로그 포스팅](https://blog.naver.com/dydwlsdydgn/222413638495)
 
 ## 투표 기능의 UML
+![image](https://user-images.githubusercontent.com/6914465/125623690-3d7da071-a0f9-4efe-b7b4-091e20e47053.png)
 
 
 
