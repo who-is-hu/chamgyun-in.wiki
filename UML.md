@@ -3,7 +3,7 @@
 [제작 과정 블로그 포스팅](https://blog.naver.com/dydwlsdydgn/222413638495)
 
 ## 투표 기능의 UML
-![image](https://postfiles.pstatic.net/MjAyMTA3MTRfMjc0/MDAxNjI2MjczNjA1OTY3.NXRTCD7jx4sQw1krv-c5e06FZAoiyJ03suwOjXbxJjsg.ZFB-MfsTBCnKtU2SuDXLff4QImSjAT1c4SaxFMLu2bwg.PNG.dydwlsdydgn/image.png?type=w966)  
+![image](https://postfiles.pstatic.net/MjAyMTA3MTVfMTEy/MDAxNjI2Mjc1MTQwNTY1.OK_SY4LNPt6r_5vjnOichKa8G5TWCg_qawFI0bLDlSgg.loF66kiJAvP75nF9mQTaJNysfIMbSZXds6cuWHhm8Iwg.PNG.dydwlsdydgn/image.png?type=w966)  
 [제작 과정 블로그 포스팅](https://blog.naver.com/dydwlsdydgn/222431775577)
 
 
