@@ -1,7 +1,7 @@
 ### Product
 - [Backlog](https://docs.google.com/spreadsheets/d/13EQiQ_8OaL-MpFEDq-KMxF8lANIbcoScDNusYm3lMuo/edit#gid=0)
 - ERD
-- [Domain Model](https://github.com/who-is-hu/chamgyun-in/wiki/Domain-Model)
+- [간략한 전체 도메인 모델](https://github.com/who-is-hu/chamgyun-in/wiki/Domain-Model)
 - [Usecase](https://github.com/who-is-hu/chamgyun-in/wiki/%EC%9C%A0%EC%A6%88%EC%BC%80%EC%9D%B4%EC%8A%A4)
 - [iOS/Prototype](https://github.com/who-is-hu/chamgyun-in/wiki/iOS-:-Prototype)
 ----
