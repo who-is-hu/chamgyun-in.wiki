@@ -1,7 +1,7 @@
 ### Product
 - [Backlog](https://docs.google.com/spreadsheets/d/13EQiQ_8OaL-MpFEDq-KMxF8lANIbcoScDNusYm3lMuo/edit#gid=0)
 - ERD
-- [백엔드 UML](https://github.com/who-is-hu/chamgyun-in/wiki/%EA%B0%84%EB%9E%B5%ED%95%9C-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8D%B8)
+- [백엔드 UML](https://github.com/who-is-hu/chamgyun-in/wiki/UML)
 - [Usecase](https://github.com/who-is-hu/chamgyun-in/wiki/%EC%9C%A0%EC%A6%88%EC%BC%80%EC%9D%B4%EC%8A%A4)
 - [iOS/Prototype](https://github.com/who-is-hu/chamgyun-in/wiki/iOS-:-Prototype)
 ----
