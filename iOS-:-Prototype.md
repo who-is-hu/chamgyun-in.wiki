@@ -1,3 +1,6 @@
+Figma Reference
+https://www.figma.com/file/HF0JdPx7wWWtzrIVHlvRi7/%EC%B0%B8%EA%B2%AC%EC%9D%B8?node-id=0%3A1
+
 ## Main View - 인기  
 ![](https://user-images.githubusercontent.com/49086747/125053854-872b7380-e0e0-11eb-8e03-ffe7d91908d8.png)
 
